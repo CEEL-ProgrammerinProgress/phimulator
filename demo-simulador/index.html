@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Demostración educativa de una página de phishing, sin recolección de datos.">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <title>Demo educativa de phishing · Phimulator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="demo-badge">
+    <span>Demo educativa — no se guarda ningún dato</span>
+    <a href="../index.html">Salir de la demo</a>
+  </div>
+
+  <main class="stage" id="stage">
+    <section class="intro">
+      <div class="mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="44" height="44">
+          <circle cx="20" cy="20" r="9" fill="none" stroke="currentColor" stroke-width="3"/>
+          <circle cx="46" cy="24" r="6" fill="currentColor"/>
+          <circle cx="24" cy="46" r="7" fill="none" stroke="currentColor" stroke-width="3"/>
+          <line x1="26" y1="27" x2="40" y2="23" stroke="currentColor" stroke-width="3"/>
+          <line x1="22" y1="29" x2="24" y2="39" stroke="currentColor" stroke-width="3"/>
+        </svg>
+      </div>
+      <h1>Conecta con<br>lo que te<br><span>importa</span>.</h1>
+      <p class="sub">Esta pantalla imita, a propósito, la forma de una página de inicio de sesión real: es el ejemplo que usamos para enseñar a reconocer un intento de phishing antes de que ocurra uno de verdad.</p>
+    </section>
+
+    <section class="panel" id="loginPanel">
+      <form id="loginForm" class="card" autocomplete="off" novalidate>
+        <p class="card-eyebrow">Inicia sesión en ConectaHub</p>
+        <label class="field">
+          <span>Correo electrónico o usuario</span>
+          <input type="text" id="email" placeholder="tu@correo.com" required>
+        </label>
+        <label class="field">
+          <span>Contraseña</span>
+          <input type="password" id="password" placeholder="Tu contraseña" required autocomplete="off">
+        </label>
+        <button type="submit" class="btn-primary">Iniciar sesión</button>
+        <button type="button" class="link-btn" id="forgotLink">¿Olvidaste tu contraseña?</button>
+        <hr>
+        <button type="button" class="btn-secondary" id="createAccount">Crear cuenta nueva</button>
+      </form>
+
+      <div class="card reveal" id="reveal" hidden>
+        <p class="reveal-kicker">Esto era una simulación</p>
+        <h2>Acabas de "caer" en una página de phishing</h2>
+        <p>No se guardó nada de lo que escribiste: esta demo no tiene servidor ni base de datos detrás. Pero una página real diseñada así sí habría capturado tu correo y tu contraseña.</p>
+        <p class="reveal-label">Señales que debiste notar:</p>
+        <ul id="flagList"></ul>
+        <button type="button" class="btn-primary" id="resetDemo">Reiniciar la demo</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-links">
+      <a href="#">Centro de ayuda</a>
+      <a href="#">Privacidad</a>
+      <a href="#">Cookies</a>
+      <a href="#">Condiciones</a>
+      <a href="#">Equipo</a>
+      <a href="#">Empleo</a>
+      <a href="#">Desarrolladores</a>
+    </div>
+    <p class="copyright">ConectaHub (marca ficticia para esta demo) · Phimulator © 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>

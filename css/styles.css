@@ -1,0 +1,68 @@
+/* Phimulator - estilos del sitio principal (fuera de la demo) */
+
+body {
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+/* Header de inicio */
+.hero-bg {
+  background: linear-gradient(135deg, #0d1b2a 0%, #1b263b 55%, #2a4365 100%);
+}
+
+.hero-text { max-width: 560px; }
+
+.btn-blur {
+  backdrop-filter: blur(4px);
+  background: rgba(255, 255, 255, .08);
+}
+
+/* Panel de métricas del inicio */
+.dashboard-card {
+  background: rgba(255, 255, 255, .06);
+  border: 1px solid rgba(255, 255, 255, .15);
+  border-radius: 12px;
+  padding: 1.6rem;
+  backdrop-filter: blur(6px);
+  color: #fff;
+  max-width: 420px;
+}
+
+.dashboard-title {
+  color: rgba(255, 255, 255, .7);
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.dashboard-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.stat-box {
+  background: rgba(255, 255, 255, .06);
+  border-radius: 8px;
+  padding: .9rem 1.1rem;
+}
+
+.stat-label {
+  display: block;
+  font-size: .8rem;
+  color: rgba(255, 255, 255, .65);
+  margin-bottom: .3rem;
+}
+
+.stat-value {
+  display: block;
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+/* Icono circular usado en contacto / about */
+.feature {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.2rem;
+  height: 3.2rem;
+  font-size: 1.4rem;
+}
